@@ -1010,6 +1010,13 @@ document.getElementById("searchInput")
 
 renderDashboard();
 
+
+let user = JSON.parse(localStorage.getItem("paisaUser"));
+
+if (user) {
+    document.querySelector(".greeting h1").innerText =
+        "Hi, " + user.name + " 👋";
+}
 </script>
 
 </body>
